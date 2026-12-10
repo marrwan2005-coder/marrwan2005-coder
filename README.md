@@ -1,30 +1,27 @@
-# Hi, I'm Marrwan 👋
+<img src="assets/banner.svg" width="100%" alt="Marrwan - engineering student building software and hardware">
 
-Engineering student in Egypt. I build tools where software meets hardware: desktop apps, embedded projects, and the occasional reverse-engineering side quest.
+<img src="assets/divider.svg" width="100%" alt="">
 
-## What I work on
+<img src="assets/about.svg" width="100%" alt="About">
 
-- **Desktop & mobile apps**: Python/Qt, Kotlin (Android), TypeScript
-- **Embedded & electronics**: Arduino, ESP32, sensors, circuit simulation
-- **Tooling**: reverse engineering, local-first apps, automation
+Engineering student in Egypt. I build tools where software meets hardware: desktop and Android apps, Arduino and sensor projects, and the occasional reverse-engineering side quest. I like local-first apps that work offline and keep your data on your machine.
 
-## Languages & tools
+<img src="assets/skills-head.svg" width="100%" alt="Skills">
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white)
+<img src="assets/skills.svg" width="100%" alt="Python, TypeScript, JavaScript, Kotlin, C++, HTML, Arduino, Android">
 
-## Stats
+<img src="assets/quests.svg" width="100%" alt="Quests">
 
-![Marrwan's GitHub stats](https://github-readme-stats.vercel.app/api?username=marrwan2005-coder&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marrwan2005-coder&layout=compact&hide_border=true)
+- **[water_flow_metar](https://github.com/marrwan2005-coder/water_flow_metar)**: a water flow meter built around the YF-S201 sensor (C++)
+- _More quests loading..._
 
-## Featured projects
+<img src="assets/stats.svg" width="100%" alt="Stats">
 
-<!-- Only public repos show up for visitors. Make a repo public, then list it here. -->
-- [water_flow_metar](https://github.com/marrwan2005-coder/water_flow_metar): water flow meter with a YF-S201 sensor (C++)
-- _More coming soon_
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=marrwan2005-coder&show_icons=true&hide_border=true&bg_color=0a0e14&title_color=2ee6ff&text_color=eaf6ff&icon_color=39ff96">
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marrwan2005-coder&layout=compact&hide_border=true&bg_color=0a0e14&title_color=2ee6ff&text_color=eaf6ff">
+</p>
 
+<img src="assets/divider.svg" width="100%" alt="">
+
+<img src="assets/footer.svg" width="100%" alt="Press start">
