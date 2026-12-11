@@ -4,6 +4,10 @@
 
 <img src="assets/about-box.svg" width="100%" alt="Hello! I am Marrwan. I build tools where software meets hardware: desktop and Android apps, Arduino projects and local-first code.">
 
+<img src="assets/sysinfo-head.svg" width="100%" alt="System info">
+
+<img src="assets/sysinfo.svg" width="100%" alt="Marrwan, engineering student in Egypt. Languages: Python, TypeScript, Kotlin, JavaScript, C++, HTML. Interests: desktop and Android apps, Arduino, sensors, circuits, reverse engineering.">
+
 <img src="assets/skills-head.svg" width="100%" alt="Skills">
 
 <img src="assets/skills.svg" width="100%" alt="Python, TypeScript, JavaScript, Kotlin, C++, HTML, Arduino, Android">
